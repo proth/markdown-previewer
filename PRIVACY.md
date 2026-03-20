@@ -1,4 +1,3 @@
-@@ -0,0 +1,76 @@
 # Privacy Policy
 
 Last updated: March 20, 2026
